@@ -14,14 +14,14 @@ Welcome to the Mars2 wiki!
 5. Subscription/Entry to Gallery
 6. Chat Functionality
 
-##Marketplace
+## Marketplace
 1. Subscriber Log In
 2. Provider Log In
 3. Content Upload
 4. Content Minting
 5. Content Publishing
-* Set Description
-* Set Price
+    * Set Description
+    * Set Price
 6. Content Analysis
 7. Subscriber Profile
 8. Provider Profile
