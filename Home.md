@@ -3,7 +3,7 @@ Welcome to the Mars2 wiki!
 # Use case/Idea
 1. Gallery
 2. Marketplace
-3. Universal LogIn Transaction Language
+3. Universal LogIn Protocol 
 4. Tracking chain
 5. Health concern predictions
 6. Actuary AI
