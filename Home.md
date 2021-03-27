@@ -1,5 +1,14 @@
 Welcome to the Mars2 wiki!
 
+# Use case/Idea
+1. Gallery
+2. Marketplace
+3. Universal LogIn Transaction Language
+4. Tracking chain
+5. Health concern predictions
+6. Actuary AI
+7. Big Data Display
+
 # Findings
 
 # Features
