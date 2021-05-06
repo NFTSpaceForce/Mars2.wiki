@@ -4,7 +4,7 @@ Welcome to the Mars2 wiki!
 1. Gallery
 2. Marketplace
 3. Universal LogIn Protocol 
-4. Tracking chain
+4. Document Tracking chain
 5. Health concern predictions
 6. Actuary AI
 7. Big Data Display
@@ -22,6 +22,12 @@ Welcome to the Mars2 wiki!
 4. Gallery Minting (Simple)
 5. Subscription/Entry to Gallery
 6. Chat Functionality
+7. Categories
+* Collectables
+* Art/Artifacts
+* Architecture
+* Street
+
 
 
 ## Marketplace
