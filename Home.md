@@ -27,7 +27,8 @@ Welcome to the Mars2 wiki!
 * Art/Artifacts
 * Architecture
 * Street
-
+* Emerging Artists
+* Influencers
 
 
 ## Marketplace
