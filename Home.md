@@ -20,6 +20,7 @@ Welcome to the Mars2 wiki!
     * Number of rooms
 3. Content upload to Gallery
 4. Gallery Minting (Simple)
+5. Mobile Minting (Phone Photos for Social sites)
 5. Subscription/Entry to Gallery
 6. Chat Functionality
 7. Categories
