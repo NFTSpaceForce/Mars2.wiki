@@ -23,12 +23,12 @@ Welcome to the Mars2 wiki!
 5. Subscription/Entry to Gallery
 6. Chat Functionality
 7. Categories
-* Collectables
-* Art/Artifacts
-* Architecture
-* Street
-* Emerging Artists
-* Influencers
+    * Collectables
+    * Art/Artifacts
+    * Architecture
+    * Street
+    * Emerging Artists
+    * Influencers
 
 
 ## Marketplace
