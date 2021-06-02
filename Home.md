@@ -3,11 +3,12 @@ Welcome to the Mars2 wiki!
 # Use case/Idea
 1. Gallery
 2. Marketplace
-3. Universal LogIn Protocol 
+3. Universal LogIn Protocol
 4. Document Tracking chain
 5. Health concern predictions
 6. Actuary AI
 7. Big Data Display
+8. Insta-chain: Configure - click - create a blockchain for your business
 
 # Findings
 
