@@ -31,7 +31,9 @@ Welcome to the Mars2 wiki!
     * Street
     * Emerging Artists
     * Influencers
-
+8. Collections
+    * Mint a collection of photos
+    * Integration with a photo editor
 
 ## Marketplace
 1. Subscriber Log In
